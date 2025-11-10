@@ -1,0 +1,10 @@
+name: vm
+description: A TypeScript program to deploy a virtual machine on Amazon EC2
+runtime:
+  name: nodejs
+  options:
+    packagemanager: npm
+config:
+  pulumi:tags:
+    value:
+      pulumi:template: vm-aws-typescript
