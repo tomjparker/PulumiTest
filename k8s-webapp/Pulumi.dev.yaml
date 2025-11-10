@@ -1,0 +1,3 @@
+config:
+  k8s-webapp:namespace: default
+  k8s-webapp:replicas: "1"

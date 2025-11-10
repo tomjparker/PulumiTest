@@ -1,5 +1,6 @@
 {
   "dependencies": {
-    "@pulumi/eks": "^4.0.1"
+    "@pulumi/eks": "^4.0.1",
+    "pulumi": "^0.0.1"
   }
 }
